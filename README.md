@@ -15,8 +15,25 @@ index.html      Single-page site: hero, projects, experience, skills,
 styles.css      Design tokens + all component styles
 main.js         Scroll reveal, sticky-nav state, active-section highlighting
 favicon.svg     Monogram favicon
+cv/             Compiled CV PDF served by the download buttons
+sync-cv.sh      Copies the built PDF from the CV repo into cv/
 design-system/  Generated design system reference (ui-ux-pro-max)
 ```
+
+## Updating the CV
+
+The CV is authored in LaTeX in a separate repo (`larrymijo/CV`). The PDF is committed
+here so the site stays self-contained — same origin, no third-party dependency, and the
+`download` attribute can set a proper filename.
+
+After rebuilding the PDF in the CV repo:
+
+```bash
+./sync-cv.sh
+```
+
+That copies `../CV/main.pdf` to `cv/Lawrence-Arciniegas-CV.pdf`, verifying it is a real
+PDF first. Set `CV_REPO=/path/to/CV` if the repo lives elsewhere. Commit the result.
 
 ## Run locally
 
@@ -46,4 +63,4 @@ monochrome light one.
 
 ## Author
 
-Lawrence Arciniegas — [GitHub](https://github.com/larrymijo) · [LinkedIn](https://www.linkedin.com/in/lawrence-arciniegas)
+Lawrence Arciniegas — [GitHub](https://github.com/larrymijo) · [LinkedIn](https://www.linkedin.com/in/lawrence-arciniegas-245a7b19a)

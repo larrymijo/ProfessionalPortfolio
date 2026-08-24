@@ -346,6 +346,8 @@ code {
   transition: background var(--dur) var(--ease), border-color var(--dur) var(--ease),
               color var(--dur) var(--ease);
 }
+.btn { gap: 0.55rem; }
+.btn__icon { flex: none; margin-left: -0.15rem; }
 .btn--primary { background: var(--ink-900); color: var(--white); }
 .btn--primary:hover { background: var(--ink-600); }
 .btn--ghost { border-color: var(--ink-400); color: var(--ink-900); }
@@ -651,7 +653,17 @@ code {
   color: var(--ink-400);
 }
 .footer__inner p { margin: 0; }
-.footer__loc { flex: 1; text-align: center; }
+.footer__cv {
+  flex: 1;
+  text-align: center;
+  color: var(--ink-500);
+  cursor: pointer;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.footer__cv:hover { color: var(--ink-900); }
 .footer__top {
   display: inline-flex;
   align-items: center;
@@ -699,7 +711,7 @@ code {
   .skillcard, .contact__card { border-right: none; }
 
   .footer__inner { justify-content: flex-start; }
-  .footer__loc { flex: 100%; text-align: left; order: 3; }
+  .footer__cv { flex: 100%; text-align: left; justify-content: flex-start; order: 3; }
 }
 
 @media (max-width: 420px) {
