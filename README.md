@@ -1,6 +1,6 @@
 # Professional Portfolio
 
-Personal portfolio site for Lawrence Arciniegas — Software Engineer, Kristianstad, Sweden.
+Personal portfolio site for Lawrence Arciniegas — Software Developer, Kristianstad, Sweden.
 
 ## Stack
 
@@ -22,18 +22,16 @@ design-system/  Generated design system reference (ui-ux-pro-max)
 
 ## Updating the CV
 
-The CV is authored in LaTeX in a separate repo (`larrymijo/CV`). The PDF is committed
-here so the site stays self-contained — same origin, no third-party dependency, and the
-`download` attribute can set a proper filename.
+The general CV is built separately. The public website serves
+only the reviewed PDF, on the same origin. Copy only the approved general CV, never private application materials.
 
-After rebuilding the PDF in the CV repo:
+After rebuilding and reviewing the general CV:
 
 ```bash
-./sync-cv.sh
+CV_PDF=/path/to/main.pdf ./sync-cv.sh
 ```
 
-That copies `../CV/main.pdf` to `cv/Lawrence-Arciniegas-CV.pdf`, verifying it is a real
-PDF first. Set `CV_REPO=/path/to/CV` if the repo lives elsewhere. Commit the result.
+Commit the synced PDF with the corresponding website change.
 
 ## Run locally
 
