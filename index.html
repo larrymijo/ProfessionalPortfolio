@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Lawrence Arciniegas — Software Engineer</title>
-<meta name="description" content="Lawrence Arciniegas — Software Engineer based in Kristianstad, Sweden. Java, Python and TypeScript across web, mobile and backend, with foundations in algorithms, operating systems, networks, security and machine learning." />
+<title>Lawrence Arciniegas — Software Developer</title>
+<meta name="description" content="Lawrence Arciniegas, software developer in Kristianstad, Sweden. Selected web, mobile and data projects. Graduating June 2027 and open to junior software roles." />
 <meta name="author" content="Lawrence Arciniegas" />
 
 <meta property="og:type" content="website" />
-<meta property="og:title" content="Lawrence Arciniegas — Software Engineer" />
-<meta property="og:description" content="Software Engineer in Kristianstad, Sweden. Java, Python and TypeScript across web, mobile and backend." />
+<meta property="og:title" content="Lawrence Arciniegas — Software Developer" />
+<meta property="og:description" content="Software developer in Kristianstad, Sweden. Explore selected web, mobile and data work." />
 <meta name="twitter:card" content="summary_large_image" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -23,7 +23,7 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Lawrence Arciniegas",
-  "jobTitle": "Software Engineer",
+  "jobTitle": "Software Developer",
   "email": "lawrencearciniegas@gmail.com",
   "address": { "@type": "PostalAddress", "addressLocality": "Kristianstad", "addressCountry": "SE" },
   "sameAs": [
@@ -31,13 +31,13 @@
     "https://www.linkedin.com/in/lawrence-arciniegas-245a7b19a"
   ],
   "knowsAbout": [
-    "Software Engineering", "Java", "Python", "TypeScript", "JavaScript",
+    "Software Developering", "Java", "Python", "TypeScript", "JavaScript",
     "Algorithms and Data Structures", "Operating Systems", "Machine Learning",
     "Mobile Application Development", "Data Communication", "Computer Networks",
     "Computer Security", "Web Development", "PostgreSQL"
   ],
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "Kristianstad University" },
   "alumniOf": [
-    { "@type": "CollegeOrUniversity", "name": "Kristianstad University" },
     { "@type": "CollegeOrUniversity", "name": "Uppsala University" }
   ],
   "hasCredential": [
@@ -78,21 +78,19 @@
   <div class="wrap hero__inner">
     <p class="hero__status reveal">
       <span class="dot" aria-hidden="true"></span>
-      Open to internships &amp; junior engineering roles
+      Open to junior software roles · Summer 2027
     </p>
 
     <h1 class="hero__title reveal">Lawrence Arciniegas</h1>
 
-    <p class="hero__role reveal">Software Engineer</p>
+    <p class="hero__role reveal">Software Developer</p>
 
     <p class="hero__lede reveal">
-      I build software across the stack and across platforms — web and mobile
-      applications, backend services and APIs — on top of computer-science
-      fundamentals: algorithms and data structures, operating systems, networks
-      and security, and machine learning. I work primarily in Java, Python and
-      TypeScript. Currently in my second year of Software Development at
-      Kristianstad University, with a prior degree in energy transition that
-      shapes how I approach system design.
+      I build web and mobile applications, backend services and data projects.
+      My recent work includes a commercial sales site, a sports platform built
+      with a university team and an offline-first mobile app. I'm in my final
+      year of Software Development at Kristianstad University and expect to
+      graduate in June 2027.
     </p>
 
     <div class="hero__actions reveal">
@@ -122,7 +120,7 @@
       </div>
       <div class="fact">
         <dt>Core languages</dt>
-        <dd>Java · Python · TypeScript</dd>
+        <dd>TypeScript · Kotlin · Python</dd>
       </div>
       <div class="fact">
         <dt>Spoken</dt>
@@ -139,14 +137,12 @@
       <p class="eyebrow"><span class="eyebrow__num">01</span> Projects</p>
       <h2 class="section__title">Selected work</h2>
       <p class="section__sub">
-        Three projects covering the range of what I do: shipping in a team, building
-        and deploying solo, and designing a system for scale before writing it.
+        Shipped work across web, mobile and data. For team projects, here's what I contributed.
       </p>
     </div>
 
     <div class="projects">
 
-      <!-- HKIF -->
       <article class="project reveal">
         <div class="project__meta">
           <span class="project__index">001</span>
@@ -154,78 +150,139 @@
         </div>
         <div class="project__body">
           <header class="project__head">
-            <h3 class="project__title">HKIF Sports Platform</h3>
-            <p class="project__role">Frontend Developer · 6-person team · Fullstack Development course, HKR</p>
+            <h3 class="project__title">Organisk LM</h3>
+            <p class="project__role">Web Developer · Commercial site</p>
           </header>
-
-          <p class="project__desc">
-            A sports activity platform for Kristianstad University students. Activities were
-            previously announced only through Instagram — no structured schedule, no way to
-            track cancellations, nothing centralised. HKIF replaced that with a single platform
-            for schedules, real-time activity status and role-based management.
-          </p>
-
+          <p class="project__desc">A responsive sales site with a filterable catalogue and an inquiry cart that routes customers to WhatsApp or email.</p>
           <div class="project__contrib">
-            <h4>What I built</h4>
+            <h4>My contribution</h4>
             <ul>
-              <li><strong>Authentication flow</strong> — login and registration pages with validation and password-strength feedback, wired into a JWT-backed <code>AuthContext</code> with session rehydration via <code>/me</code>.</li>
-              <li><strong>Role-based route protection</strong> — a reusable guard component taking a <code>requiredRoles</code> prop, gating member, leader, board and admin surfaces.</li>
-              <li><strong>Admin statistics dashboard</strong> — Recharts-based analytics behind an admin-only route, later refactored into a thin container with three isolated chart components and <code>useNowTick</code> / <code>useIsAdmin</code> hooks replacing duplicated logic.</li>
-              <li><strong>Schedule filtering</strong> — filter controls for sport, day and favourites, backed by a shared enum module.</li>
-              <li><strong>Participation service</strong> — register/unregister API layer with a live spots-left counter.</li>
-              <li><strong>App-wide resilience</strong> — global toast notification system, skeleton loaders, mid-session JWT expiry handling and a 404 route.</li>
-              <li><strong>Production fix</strong> — traced failing production API calls to hardcoded paths and centralised the base URL into a single config module rather than repeating the environment lookup across six files.</li>
+              <li>Rebuilt the one-page site into six responsive pages with Vite and JavaScript.</li>
+              <li>Added product filters, a persistent inquiry cart, image optimisation and structured product metadata.</li>
             </ul>
           </div>
-
           <ul class="tags" aria-label="Technologies">
-            <li>React</li><li>Vite</li><li>React Router</li><li>Recharts</li>
-            <li>Express</li><li>TypeScript</li><li>PostgreSQL</li><li>Prisma</li><li>JWT</li>
+            <li>JavaScript</li><li>Vite</li><li>Web accessibility</li><li>SEO</li>
           </ul>
-
           <div class="project__links">
-            <a class="link" href="https://hkif-web.vercel.app/" target="_blank" rel="noopener noreferrer">
-              Live demo <span class="link__arrow" aria-hidden="true">→</span>
+            <a class="link" href="https://www.organisklm.com/" target="_blank" rel="noopener noreferrer">
+              Live site <span class="link__arrow" aria-hidden="true">→</span>
             </a>
           </div>
         </div>
       </article>
 
-      <!-- WORLD CUP 2026 -->
       <article class="project reveal">
         <div class="project__meta">
           <span class="project__index">002</span>
+          <span class="badge">Team project</span>
+        </div>
+        <div class="project__body">
+          <header class="project__head">
+            <h3 class="project__title">HKIF Sports Platform</h3>
+            <p class="project__role">Frontend Developer · Six-person team · Kristianstad University</p>
+          </header>
+          <p class="project__desc">A student sports platform for browsing activities, checking availability and managing schedules.</p>
+          <div class="project__contrib">
+            <h4>My contribution</h4>
+            <ul>
+              <li>Built the JWT-backed login flow and reusable route protection for member, leader, board and admin roles.</li>
+              <li>Built the admin statistics dashboard and connected activity sign-ups to a live spots-left counter.</li>
+            </ul>
+          </div>
+          <ul class="tags" aria-label="Technologies">
+            <li>React</li><li>TypeScript</li><li>Express</li><li>PostgreSQL</li>
+          </ul>
+          <div class="project__links">
+            <a class="link" href="https://github.com/jasminerezai/hkif-web" target="_blank" rel="noopener noreferrer">
+              Team repository <span class="link__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project__meta">
+          <span class="project__index">003</span>
           <span class="badge badge--live">Live</span>
         </div>
         <div class="project__body">
           <header class="project__head">
-            <h3 class="project__title">World Cup 2026 — Match Center</h3>
-            <p class="project__role">Solo project · Next.js 16 · React 19 · TypeScript</p>
+            <h3 class="project__title">KELOR Mascot</h3>
+            <p class="project__role">Interactive 3D site</p>
           </header>
-
-          <p class="project__desc">
-            A match center for the 2026 World Cup: all 104 fixtures across the USA, Canada and
-            Mexico, every kick-off converted to the visitor's own timezone, live scores, group
-            standings computed from real results, and a full bracket-prediction game.
-          </p>
-
+          <p class="project__desc">A 3D mascot experience built for the browser, with touch controls, an alternate mobile game and a deployment quality budget.</p>
           <div class="project__contrib">
-            <h4>What I built</h4>
+            <h4>My contribution</h4>
             <ul>
-              <li><strong>Timezone correctness by construction</strong> — kick-offs are stored in UTC and converted client-side through the <code>Intl</code> API, so every visitor sees the right local time with no server-side guessing and no per-user configuration.</li>
-              <li><strong>Live score pipeline</strong> — a Next.js Route Handler at <code>/api/matches</code> that enriches every fixture from ESPN's public keyless feed with score, status and live minute. The client polls on a ~25s interval, and a badge tells the user whether they are seeing live or fallback data.</li>
-              <li><strong>Standings computed, not hardcoded</strong> — group tables derived from actual results (points, goal difference, form), including the race for the eight best third-placed teams, a top-scorer leaderboard and tournament-wide stats.</li>
-              <li><strong>Prediction engine</strong> — enter a scoreline for any group match and the tables, qualifiers and best-third calculations recompute live; knockout rounds resolve level games on penalties to crown a champion, with autosave to local storage.</li>
-              <li><strong>Bilingual by default</strong> — the UI detects browser language and defaults to Spanish for non-English visitors, with a persisted ES/EN toggle, localized dates, and deep-linkable <code>?lang=</code> URLs.</li>
-              <li><strong>Match detail sheets</strong> — scorers, possession and shot comparisons, attendance, broadcasters and recent form, all derived from the feed already in memory rather than additional requests.</li>
+              <li>Built the interactive Next.js and Three.js experience.</li>
+              <li>Added Vitest and Playwright coverage and set Lighthouse CI checks for performance and accessibility.</li>
             </ul>
           </div>
-
           <ul class="tags" aria-label="Technologies">
-            <li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>Tailwind CSS v4</li>
-            <li>Route Handlers</li><li>Intl API</li><li>i18n</li><li>Vercel</li>
+            <li>Next.js</li><li>Three.js</li><li>Playwright</li><li>Vitest</li>
           </ul>
+          <div class="project__links">
+            <a class="link" href="https://kelormascot.vercel.app/" target="_blank" rel="noopener noreferrer">
+              Live site <span class="link__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </article>
 
+      <article class="project reveal">
+        <div class="project__meta">
+          <span class="project__index">004</span>
+          <span class="badge badge--live">Live</span>
+        </div>
+        <div class="project__body">
+          <header class="project__head">
+            <h3 class="project__title">Court Ready</h3>
+            <p class="project__role">Offline-first mobile and web app</p>
+          </header>
+          <p class="project__desc">A training tracker that runs as an installable iPhone web app and an Android APK, with on-device data.</p>
+          <div class="project__contrib">
+            <h4>My contribution</h4>
+            <ul>
+              <li>Built tracking and backup flows for use without an internet connection.</li>
+              <li>Set up GitHub Actions to test changes, build the release APK and publish the web app.</li>
+            </ul>
+          </div>
+          <ul class="tags" aria-label="Technologies">
+            <li>React Native</li><li>Expo</li><li>TypeScript</li><li>GitHub Actions</li>
+          </ul>
+          <div class="project__links">
+            <a class="link" href="https://larrymijo.github.io/court-ready/" target="_blank" rel="noopener noreferrer">
+              Open web app <span class="link__arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="link" href="https://github.com/larrymijo/court-ready" target="_blank" rel="noopener noreferrer">
+              Source <span class="link__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project__meta">
+          <span class="project__index">005</span>
+          <span class="badge badge--live">Live</span>
+        </div>
+        <div class="project__body">
+          <header class="project__head">
+            <h3 class="project__title">World Cup 2026 Match Center</h3>
+            <p class="project__role">Solo project · Bilingual web app</p>
+          </header>
+          <p class="project__desc">A match centre for all 104 fixtures, with kickoffs shown in the visitor’s own time zone and group standings computed from results.</p>
+          <div class="project__contrib">
+            <h4>My contribution</h4>
+            <ul>
+              <li>Built a Next.js route handler that normalises a public score feed and shows when the site uses fallback data.</li>
+              <li>Built a bracket predictor with local autosave and an English/Spanish interface.</li>
+            </ul>
+          </div>
+          <ul class="tags" aria-label="Technologies">
+            <li>Next.js</li><li>React</li><li>TypeScript</li><li>i18n</li>
+          </ul>
           <div class="project__links">
             <a class="link" href="https://whenfwc.vercel.app/" target="_blank" rel="noopener noreferrer">
               Live site <span class="link__arrow" aria-hidden="true">→</span>
@@ -234,45 +291,32 @@
         </div>
       </article>
 
-      <!-- PRODUCTIO -->
       <article class="project reveal">
         <div class="project__meta">
-          <span class="project__index">003</span>
-          <span class="badge">Phase 1</span>
+          <span class="project__index">006</span>
+          <span class="badge">Team project</span>
         </div>
         <div class="project__body">
           <header class="project__head">
-            <h3 class="project__title">Productio — Task &amp; Scheduling Engine</h3>
-            <p class="project__role">Solo project · System design &amp; implementation</p>
+            <h3 class="project__title">CONMEBOL Score Prediction</h3>
+            <p class="project__role">Machine learning · Kristianstad University</p>
           </header>
-
-          <p class="project__desc">
-            A productivity application that starts as a task list and grows into a scheduling
-            engine, built in deliberate phases on a single premise: the hard part of this
-            category is never the CRUD, and the projects that fail are the ones that discover
-            that at month four.
-          </p>
-
+          <p class="project__desc">A team study comparing linear regression and random forest models for predicting international football scores.</p>
           <div class="project__contrib">
-            <h4>The three problems the architecture is shaped around</h4>
+            <h4>My contribution</h4>
             <ul>
-              <li><strong>The scheduling engine</strong> — recurrence rules, timezones and DST, delivering each reminder at the correct moment per user. Timezone lives on the user record so "9am daily" survives both a DST transition and air travel.</li>
-              <li><strong>The sync layer</strong> — the same task edited on a phone and a laptop, one of them offline, reconciled without data loss.</li>
-              <li><strong>The integration layer</strong> — OAuth tokens, webhooks and two-way reconciliation with external calendars that hold their own opinion about the truth.</li>
-            </ul>
-            <h4>Engineering decisions</h4>
-            <ul>
-              <li><strong>Strict request flow</strong> — <code>route → validate (Zod) → service → repository → database</code>, with user scoping enforced in exactly one layer so it cannot be forgotten.</li>
-              <li><strong>End-to-end type safety</strong> — a shared Zod schema package consumed by both the React client and the Fastify API across a pnpm + Turborepo monorepo.</li>
-              <li><strong>Idempotent delivery</strong> — reminder dispatch behind a single adapter interface with idempotency keys, so retries cannot double-notify.</li>
-              <li><strong>Explicit exclusions</strong> — no Next.js (no SEO requirement, and a separate API server suits the planned worker fleet), no Redux (server state is not client state), no dedicated vector database (pgvector until proven insufficient).</li>
+              <li>Prepared the match data and built pre-match features, with tests for data leakage.</li>
+              <li>Implemented linear regression in NumPy and contributed to baseline comparisons and time-ordered evaluation.</li>
             </ul>
           </div>
-
           <ul class="tags" aria-label="Technologies">
-            <li>React</li><li>TypeScript</li><li>TanStack Query</li><li>Zustand</li>
-            <li>Fastify</li><li>Zod</li><li>PostgreSQL</li><li>Drizzle</li><li>Turborepo</li>
+            <li>Python</li><li>NumPy</li><li>pandas</li><li>scikit-learn</li>
           </ul>
+          <div class="project__links">
+            <a class="link" href="https://github.com/larrymijo/Project_machine_learning" target="_blank" rel="noopener noreferrer">
+              Team repository <span class="link__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
         </div>
       </article>
 
@@ -290,18 +334,17 @@
 
     <ol class="timeline">
       <li class="tl reveal">
-        <div class="tl__when">2024 — Present</div>
+        <div class="tl__when">Current</div>
         <div class="tl__what">
-          <h3 class="tl__role">Operator &amp; Web Lead</h3>
-          <p class="tl__org">Organisk LM · Ecuador</p>
+          <h3 class="tl__role">Web Developer</h3>
+          <p class="tl__org">Organisk LM · Remote</p>
           <p class="tl__desc">
-            Produce organic fertilizers for sustainable crop production, applying
-            circular-economy principles to daily operations. Designed and shipped the
-            company's commercial website end-to-end — responsive, SEO-optimised, and built
-            without a CMS dependency so it stays fast and cheap to maintain.
+            Rebuilt the company's one-page website into a responsive commercial site
+            with a filterable product catalogue and a customer inquiry cart. Improved
+            image loading and added metadata for search and sharing.
           </p>
           <ul class="tags tags--sm" aria-label="Focus areas">
-            <li>Web development</li><li>SEO</li><li>Circular economy</li>
+            <li>Web development</li><li>JavaScript</li><li>SEO</li>
           </ul>
         </div>
       </li>
@@ -312,9 +355,8 @@
           <h3 class="tl__role">Student Intern</h3>
           <p class="tl__org">J3M · Ecuador</p>
           <p class="tl__desc">
-            Promoted isolated photovoltaic systems in rural Ecuador. Developed frameworks
-            to bring off-grid solar to remote communities, improving energy access and
-            socio-economic outcomes in areas the grid had never reached.
+            Developed a framework for assessing rural off-grid solar systems in Ecuador,
+            considering reliability, affordability and community uptake.
           </p>
           <ul class="tags tags--sm" aria-label="Focus areas">
             <li>Solar</li><li>Field research</li><li>Energy access</li>
@@ -332,7 +374,7 @@
           <h3 class="tl__role">Software Development</h3>
           <p class="tl__org">Kristianstad University (HKR) · Sweden</p>
           <p class="tl__desc">
-            Second year. Coursework across full-stack development, algorithms, data
+            Final year, expected graduation June 2027. Coursework includes full-stack development, algorithms, data
             structures, object-oriented design and functional programming, in Java,
             Python, JavaScript and TypeScript.
           </p>
@@ -370,7 +412,7 @@
       <div class="skillcard reveal">
         <h3 class="skillcard__title">Languages</h3>
         <ul class="tags">
-          <li>Java</li><li>Python</li><li>TypeScript</li><li>JavaScript</li>
+          <li>TypeScript</li><li>Kotlin</li><li>Python</li><li>JavaScript</li><li>Java</li>
           <li>SQL</li><li>HTML</li><li>CSS</li>
         </ul>
       </div>
@@ -396,7 +438,7 @@
         <h3 class="skillcard__title">Applications &amp; Frontend</h3>
         <ul class="tags">
           <li>Mobile app development</li><li>Progressive web apps</li><li>React</li>
-          <li>Next.js</li><li>Vite</li><li>Tailwind CSS</li>
+          <li>Next.js</li><li>React Native</li><li>Jetpack Compose</li><li>Vite</li>
           <li>React Router</li><li>TanStack Query</li>
         </ul>
       </div>
@@ -414,7 +456,7 @@
         <h3 class="skillcard__title">Tools &amp; Practice</h3>
         <ul class="tags">
           <li>Git</li><li>GitHub</li><li>Code review</li><li>Docker</li>
-          <li>LaTeX</li><li>Vercel</li><li>Monorepos</li><li>Agile teamwork</li>
+          <li>GitHub Actions</li><li>Playwright</li><li>Vitest</li><li>Agile teamwork</li>
         </ul>
       </div>
     </div>
@@ -495,23 +537,19 @@
         <p class="eyebrow"><span class="eyebrow__num">05</span> About</p>
         <h2 class="section__title">A developer with a systems background</h2>
         <p>
-          I'm a software engineer based in Kristianstad, Sweden, currently in my second
-          year of Software Development at Kristianstad University. My coursework spans
-          the full curriculum — algorithms and data structures, object-oriented and
-          functional programming, operating systems, data communication and computer
-          security, machine learning, and mobile as well as web application development
-          — and I work primarily in Java, Python and TypeScript.
+          I'm a software developer based in Kristianstad, Sweden. I'm finishing a
+          Software Development degree at Kristianstad University in June 2027.
+          I work mainly with React, TypeScript, Kotlin and Python, and I enjoy
+          following features through from design to testing and deployment.
         </p>
         <p>
           Before software I earned a bachelor's degree in Energy Transition,
-          Sustainability &amp; Leadership from Uppsala University. That background is why
-          I tend to look for the constraint behind a problem before reaching for the
-          implementation — whether that's a scheduling engine that has to survive DST, or
-          an off-grid solar deployment that has to survive being three hours from the
-          nearest technician.
+          Sustainability &amp; Leadership from Uppsala University. It taught me to
+          look at the constraints around a problem before choosing an implementation,
+          something I bring to software work across industries.
         </p>
         <p>
-          I work well in teams. On the HKIF project I shipped alongside five other
+          On the HKIF web platform, I shipped alongside five other
           developers in a shared repository — reviewing pull requests, resolving merge
           conflicts, refactoring a teammate's page into maintainable components, and
           debugging a production issue that only appeared after deployment.
@@ -530,8 +568,8 @@
             <div><dt>Studying</dt><dd>Software Development, HKR</dd></div>
             <div><dt>Prior degree</dt><dd>Energy Transition, Uppsala</dd></div>
             <div><dt>Languages</dt><dd>English, Spanish, Swedish</dd></div>
-            <div><dt>Focus</dt><dd>Systems, applications, ML</dd></div>
-            <div><dt>Status</dt><dd class="dd--accent">Open to opportunities</dd></div>
+            <div><dt>Focus</dt><dd>Web, mobile, backend and data</dd></div>
+            <div><dt>Status</dt><dd class="dd--accent">Junior roles from summer 2027</dd></div>
           </dl>
         </div>
       </aside>
@@ -546,7 +584,7 @@
       <p class="eyebrow"><span class="eyebrow__num">06</span> Contact</p>
       <h2 class="section__title">Let's talk</h2>
       <p class="section__sub">
-        I'm open to internships, junior engineering roles and collaborations.
+        I'm looking for junior software developer roles and graduate programmes in Sweden starting summer 2027.
         Email is the fastest way to reach me.
       </p>
     </div>
